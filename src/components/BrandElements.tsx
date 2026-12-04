@@ -14,42 +14,39 @@ export function PrismaLogo({ compact = false, className = '' }: PrismaLogoProps)
   return (
     <div className={`inline-flex items-center gap-3 shrink-0 ${className}`}>
       <svg
-        width={compact ? 30 : 36}
-        height={compact ? 30 : 36}
-        viewBox="0 0 44 44"
+        width={compact ? 34 : 40}
+        height={compact ? 31 : 36}
+        viewBox="4 3 66 60"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
         className="shrink-0 drop-shadow-[0_0_12px_rgba(240,139,203,0.35)]"
       >
         <defs>
-          <linearGradient id={`${gradId}-a`} x1="4" y1="6" x2="36" y2="38" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#F08BCB" />
-            <stop offset="52%" stopColor="#9062E8" />
-            <stop offset="100%" stopColor="#548BFA" />
+          <linearGradient id={`${gradId}-g`} x1="7" y1="0" x2="67" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#F04FB4" />
+            <stop offset="30%" stopColor="#F08BCB" />
+            <stop offset="55%" stopColor="#9062E8" />
+            <stop offset="100%" stopColor="#55C2FA" />
           </linearGradient>
-          <linearGradient id={`${gradId}-b`} x1="38" y1="8" x2="8" y2="38" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#548BFA" />
-            <stop offset="50%" stopColor="#9062E8" />
-            <stop offset="100%" stopColor="#F08BCB" />
-          </linearGradient>
+          {/* Recorta o triângulo onde o "A" passa por cima, criando o entrelaçado */}
+          <mask id={`${gradId}-m`} maskUnits="userSpaceOnUse" x="0" y="0" width="74" height="68">
+            <rect width="74" height="68" fill="white" />
+            <path d="M18.5 46.5L36.7 12.5L55 46.5" stroke="black" strokeWidth="7.6" />
+          </mask>
         </defs>
-        {/* Triângulo principal ascendente */}
-        <polygon
-          points="20,5 37,33 5,33"
-          stroke={`url(#${gradId}-a)`}
-          strokeWidth="2.1"
-          strokeLinejoin="round"
-          fill="none"
+        {/* Triângulo invertido */}
+        <path
+          d="M9 9.5H64.5L36.7 56.5Z"
+          stroke={`url(#${gradId}-g)`}
+          strokeWidth="4.4"
+          mask={`url(#${gradId}-m)`}
         />
-        {/* Segundo triângulo entrelaçado invertido/deslocado */}
-        <polygon
-          points="24,39 39,11 9,15"
-          stroke={`url(#${gradId}-b)`}
-          strokeWidth="1.9"
-          strokeLinejoin="round"
-          strokeOpacity="0.92"
-          fill="none"
+        {/* Traço em "A" entrelaçado */}
+        <path
+          d="M18.5 46.5L36.7 12.5L55 46.5"
+          stroke={`url(#${gradId}-g)`}
+          strokeWidth="4.4"
         />
       </svg>
       <div className="flex flex-col leading-none font-display uppercase whitespace-nowrap">

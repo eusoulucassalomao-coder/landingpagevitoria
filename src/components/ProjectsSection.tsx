@@ -20,7 +20,7 @@ import { VideoModal } from './VideoModal';
 
 type FilterOption = 'Todos' | ProjectCategory;
 
-const FILTERS: FilterOption[] = ['Todos', 'Cinematográfico', 'Comercial direto'];
+const FILTERS: FilterOption[] = ['Todos', 'Produto', 'Cinematográfico'];
 
 function getPlaceholderIcon(icon?: ProjectItem['placeholderIcon']) {
   switch (icon) {

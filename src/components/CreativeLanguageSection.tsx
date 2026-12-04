@@ -29,7 +29,7 @@ const PANELS: LanguagePanel[] = [
   {
     key: 'comercial',
     number: '02',
-    title: 'Comercial direto',
+    title: 'Produto',
     subtitle: 'Clareza, dinamismo e foco em conversão',
     description:
       'Apresentação objetiva de produtos, benefícios e diferenciais com leitura rápida e forte apelo para anúncios e vendas.',

@@ -1,4 +1,4 @@
-export type ProjectCategory = 'Cinematográfico' | 'Comercial direto';
+export type ProjectCategory = 'Cinematográfico' | 'Produto';
 
 export interface ProjectItem {
   id: string;
@@ -37,8 +37,43 @@ export interface ProjectItem {
  */
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'tenis-esportivo',
+    id: 'oculos-apresentadora',
     number: '01',
+    title: 'Óculos com Apresentadora Virtual',
+    category: 'Produto',
+    description:
+      'Comercial envolvente com apresentadora de IA em cenário de praia ensolarado.',
+    // Equivalente aos arquivos video-oculos-apresentadora.mp4 e capa-oculos-apresentadora.jpg
+    videoSrc: '/assets/aistudio/WhatsApp_Video_2026-12-04_at_15.53.14_c706a610.mp4',
+    coverSrc: '/assets/posters/capa-oculos-apresentadora.jpg',
+    accentColor: '#F08BCB',
+  },
+  {
+    id: 'oculos-esportivos',
+    number: '02',
+    title: 'Óculos Esportivos',
+    category: 'Produto',
+    description:
+      'Comercial direto com ciclista na estrada e destaque visual para proteção UV 400.',
+    // Equivalente aos arquivos video-oculos-esportivos.mp4 e capa-oculos-esportivos.jpg
+    videoSrc: '/assets/aistudio/WhatsApp_Video_2026-12-04_at_15.53.13_73400769.mp4',
+    coverSrc: '/assets/posters/capa-oculos-esportivos.jpg',
+    accentColor: '#9062E8',
+  },
+  {
+    id: 'conjunto-fitness',
+    number: '03',
+    title: 'Conjunto Fitness',
+    category: 'Produto',
+    description:
+      'Apresentação da roupa de treino com foco no caimento, nos recortes e nos detalhes da modelagem.',
+    videoSrc: '/assets/videos/video-conjunto-fitness.mp4',
+    coverSrc: '/assets/posters/capa-conjunto-fitness.jpg',
+    accentColor: '#548BFA',
+  },
+  {
+    id: 'tenis-esportivo',
+    number: '04',
     title: 'Tênis Esportivo',
     category: 'Cinematográfico',
     description:
@@ -49,32 +84,30 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: '#548BFA',
   },
   {
-    id: 'oculos-apresentadora',
-    number: '02',
-    title: 'Óculos com Apresentadora Virtual',
-    category: 'Comercial direto',
+    id: 'sandalia-feminina',
+    number: '05',
+    title: 'Sandália Feminina',
+    category: 'Cinematográfico',
     description:
-      'Comercial envolvente com apresentadora de IA em cenário de praia ensolarado.',
-    // Equivalente aos arquivos video-oculos-apresentadora.mp4 e capa-oculos-apresentadora.jpg
-    videoSrc: '/assets/aistudio/WhatsApp_Video_2026-12-04_at_15.53.14_c706a610.mp4',
-    coverSrc: '/assets/posters/capa-oculos-apresentadora.jpg',
+      'Cenário delicado com flores em tons de azul valorizando brilho, detalhes e elegância da peça.',
+    videoSrc: '/assets/videos/video-sandalia.mp4',
+    coverSrc: '/assets/posters/capa-sandalia.jpg',
     accentColor: '#F08BCB',
   },
   {
-    id: 'oculos-esportivos',
-    number: '03',
-    title: 'Óculos Esportivos',
-    category: 'Comercial direto',
+    id: 'perfume',
+    number: '06',
+    title: 'Perfume Pure Seduction',
+    category: 'Cinematográfico',
     description:
-      'Comercial direto com ciclista na estrada e destaque visual para proteção UV 400.',
-    // Equivalente aos arquivos video-oculos-esportivos.mp4 e capa-oculos-esportivos.jpg
-    videoSrc: '/assets/aistudio/WhatsApp_Video_2026-12-04_at_15.53.13_73400769.mp4',
-    coverSrc: '/assets/posters/capa-oculos-esportivos.jpg',
-    accentColor: '#9062E8',
+      'Cena sofisticada com cetim, mármore e partículas de brilho destacando body splash e loção.',
+    videoSrc: '/assets/videos/video-perfume.mp4',
+    coverSrc: '/assets/posters/capa-perfume.jpg',
+    accentColor: '#F08BCB',
   },
   {
     id: 'luvas-boxe',
-    number: '04',
+    number: '07',
     title: 'Luvas de Boxe e Saco de Pancadas',
     category: 'Cinematográfico',
     description:
@@ -84,7 +117,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'joias-destaque',
-    number: '05',
+    number: '08',
     title: 'Joias Destaque',
     category: 'Cinematográfico',
     description:
@@ -93,30 +126,10 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: '#9062E8',
   },
   {
-    id: 'sandalia-feminina',
-    number: '06',
-    title: 'Sandália Feminina',
-    category: 'Comercial direto',
-    description:
-      'Apresentação leve e elegante destacando conforto, design e versatilidade no uso.',
-    placeholderIcon: 'sandal',
-    accentColor: '#F08BCB',
-  },
-  {
-    id: 'conjunto-fitness',
-    number: '07',
-    title: 'Conjunto Fitness',
-    category: 'Cinematográfico',
-    description:
-      'Movimento dinâmico com estética esportiva contemporânea e valorização da modelagem.',
-    placeholderIcon: 'fitness',
-    accentColor: '#548BFA',
-  },
-  {
     id: 'blusa-bordada',
-    number: '08',
+    number: '09',
     title: 'Blusa Bordada',
-    category: 'Comercial direto',
+    category: 'Produto',
     description:
       'Detalhamento preciso de texturas e bordados com apresentação clara para conversão.',
     placeholderIcon: 'shirt',
@@ -124,9 +137,9 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'macaquinho-vermelho',
-    number: '09',
+    number: '10',
     title: 'Macaquinho Vermelho',
-    category: 'Comercial direto',
+    category: 'Produto',
     description:
       'Editorial vibrante focado no caimento da peça e impacto visual imediato em redes.',
     placeholderIcon: 'sparkles',
@@ -134,9 +147,9 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'churrasqueira-eletrica',
-    number: '10',
+    number: '11',
     title: 'Churrasqueira Elétrica',
-    category: 'Comercial direto',
+    category: 'Produto',
     description:
       'Demonstração prática de uso residencial destacando praticidade e benefícios reais.',
     placeholderIcon: 'flame',
@@ -144,9 +157,9 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'kit-organizador-viagem',
-    number: '11',
+    number: '12',
     title: 'Kit Organizador de Viagem',
-    category: 'Comercial direto',
+    category: 'Produto',
     description:
       'Mostra objetiva de capacidade, compartimentos e praticidade para arrumação de malas.',
     placeholderIcon: 'luggage',

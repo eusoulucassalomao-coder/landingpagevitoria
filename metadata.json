@@ -1,0 +1,6 @@
+{
+  "name": "PRISMA CREATOR",
+  "description": "Estúdio criativo de vídeos publicitários com Inteligência Artificial. Criatividade, tecnologia e estética cinematográfica para destacar sua marca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

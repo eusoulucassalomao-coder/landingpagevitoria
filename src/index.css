@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Allura", cursive;
+  --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
+
+  --color-prisma-pink: #F08BCB;
+  --color-prisma-blue: #548BFA;
+  --color-prisma-violet: #9062E8;
+  --color-prisma-night: #171526;
+  --color-prisma-lilac: #F8F5FC;
+}
+
+@layer base {
+  html {
+    background-color: #171526;
+    color: #F8F5FC;
+    font-family: "Outfit", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #171526;
+    color: #F8F5FC;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-script {
+  font-family: "Allura", cursive;
+}
+
+.font-sans-body {
+  font-family: "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+/* Prismatic text gradient */
+.text-prisma-gradient {
+  background: linear-gradient(125deg, #F8F5FC 0%, #D9C4FA 42%, #8EB3FD 75%, #F08BCB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-prisma-title-gradient {
+  background: linear-gradient(100deg, #F8F5FC 0%, #E7D8FB 38%, #A5BDFC 74%, #F08BCB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glassmorphism surfaces */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.055) 0%,
+    rgba(144, 98, 232, 0.04) 50%,
+    rgba(23, 21, 38, 0.72) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(248, 245, 252, 0.11);
+  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.65);
+}
+
+.glass-card-luminous {
+  background: linear-gradient(
+    145deg,
+    rgba(240, 139, 203, 0.11) 0%,
+    rgba(144, 98, 232, 0.09) 48%,
+    rgba(84, 139, 250, 0.08) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(240, 139, 203, 0.42);
+  box-shadow:
+    0 24px 60px -20px rgba(144, 98, 232, 0.32),
+    inset 0 1px 0 0 rgba(248, 245, 252, 0.18);
+}
+
+/* Hide horizontal scrollbar on mobile project carousel while keeping swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
